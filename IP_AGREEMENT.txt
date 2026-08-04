@@ -1,0 +1,442 @@
+IP AGREEMENT — ACCORD DE PROPRIÉTÉ INTELLECTUELLE ET DE LICENCE
+
+MOTEUR E-COMMERCE WHITE LABEL — SOURCE COMMERCIALE
+
+© 2025 – 2026 Frahane BIO — Tous droits réservés
+Dernière mise à jour : Juin 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DÉCLARATION GÉNÉRALE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Le présent accord constitue le document de référence en matière de propriété intellectuelle
+pour le logiciel de commerce électronique white label développé par Frahane BIO
+(ci-après « l'Auteur »).
+
+Ce logiciel est un moteur e-commerce généraliste, agnostique au type de produit, destiné
+à être déployé sous marque blanche par des développeurs, des agences et des opérateurs
+tiers sur tout continent. Il prend en charge indistinctement les produits physiques,
+les produits numériques téléchargeables, les formations e-learning avec accès par token,
+les services sur devis, et toute autre offre commerciale compatible.
+
+Le présent accord s'applique à l'ensemble du code source livré, à ses dépendances
+originales, à sa documentation, à ses modèles de données, à ses templates, à ses
+configurations et à tout élément technique qui lui est attaché.
+
+Toute utilisation, déploiement ou exploitation du Logiciel implique l'acceptation pleine
+et entière des présentes clauses, sans réserve ni limitation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 1 — DÉFINITIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Logiciel
+
+Désigne l'ensemble du code source, des scripts, templates, styles, assets, modèles de
+données, fichiers de configuration, documentation et éléments techniques associés livrés
+dans le cadre du projet, quelle que soit leur dénomination interne (y compris les
+identifiants hérités tels que « book », « Book » ou « books », qui sont des artefacts
+historiques d'implémentation sans portée fonctionnelle restrictive).
+
+1.2 Auteur
+
+Désigne Frahane BIO, créateur, architecte logiciel et propriétaire exclusif du Logiciel.
+
+1.3 Acheteur
+
+Désigne toute personne physique ou morale — développeur indépendant, agence, entreprise,
+freelance ou intégrateur — ayant acquis légalement une licence d'utilisation du Logiciel
+auprès de l'Auteur contre contrepartie financière convenue.
+
+1.4 Client final
+
+Désigne toute personne physique ou morale à qui l'Acheteur livre un déploiement réalisé
+à partir du Logiciel, dans le cadre de ses propres prestations de services.
+
+1.5 Déploiement
+
+Désigne toute mise en production, installation locale ou distante, mise en ligne, instance
+hébergée ou livraison opérationnelle du Logiciel à destination d'un utilisateur final.
+
+1.6 Usage white label
+
+Désigne l'exploitation du Logiciel sous une marque, une identité visuelle, un domaine
+ou un nom commercial distincts de ceux de l'Auteur, sans mention visible de ce dernier
+dans l'interface utilisateur finale.
+
+1.7 Revente de code source
+
+Désigne toute transaction par laquelle l'Acheteur cèderait à un tiers l'accès au code
+source brut du Logiciel — modifié ou non, renommé ou non, repackagé ou non — en tant
+que produit source autonome, contre rémunération ou à titre gratuit.
+
+1.8 Revente de services
+
+Désigne toute prestation par laquelle l'Acheteur propose à ses propres clients des services
+construits sur la base du Logiciel (déploiement, hébergement, maintenance, personnalisation,
+SaaS géré), sans cession du code source. Cette forme d'exploitation est autorisée.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 2 — PROPRIÉTÉ INTELLECTUELLE DE L'AUTEUR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Propriété exclusive et perpétuelle
+
+L'intégralité du Logiciel demeure la propriété intellectuelle exclusive et perpétuelle
+de l'Auteur. Cette propriété est indépendante du nombre de licences accordées, des
+modifications éventuellement apportées par les Acheteurs, et de toute évolution du projet.
+
+2.2 Absence de transfert de propriété
+
+La vente d'une licence d'utilisation ne constitue en aucun cas :
+  — une cession de propriété du code source original
+  — une cession totale ou partielle des droits moraux de l'Auteur
+  — une cession de droits patrimoniaux au-delà de ceux expressément définis
+  — une renonciation à l'identité ou à la paternité de l'œuvre
+
+2.3 Droits moraux inaliénables
+
+Conformément aux principes fondamentaux du droit d'auteur, notamment tels qu'établis par
+la Convention de Berne pour la protection des œuvres littéraires et artistiques, l'Auteur
+conserve de façon inaliénable et perpétuelle :
+
+  (a) Le droit de divulgation — seul l'Auteur décide si et quand une nouvelle version
+      du Logiciel est divulguée au public
+  (b) Le droit à la paternité — l'Auteur est et demeure l'auteur reconnu du Logiciel,
+      et nul ne peut se substituer à lui dans cette qualité
+  (c) Le droit au respect de l'intégrité — l'Auteur peut s'opposer à toute modification
+      présentée comme issue de lui ou portant atteinte à sa réputation
+  (d) Le droit de repentir — l'Auteur se réserve le droit de retirer ou modifier le
+      Logiciel dans ses propres canaux de distribution, sans affecter les licences déjà accordées
+
+2.4 Droits patrimoniaux conservés
+
+L'Auteur conserve la totalité des droits patrimoniaux, notamment :
+
+  — Le droit de reproduction et de distribution du Logiciel sous toutes formes
+  — Le droit de modifier, adapter et faire évoluer l'architecture et les fonctionnalités
+  — Le droit d'accorder simultanément d'autres licences à d'autres clients, sans exclusivité
+    sauf accord écrit distinct et rémunéré
+  — Le droit de commercialiser de nouvelles versions, modules ou extensions du Logiciel
+  — Le droit de créer et de commercialiser des œuvres dérivées
+  — Le droit de transférer ou de céder ses propres droits à un successeur légitime
+  — Le droit de poursuivre librement son développement, indépendamment des licences accordées
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 3 — DROITS ACCORDÉS À L'ACHETEUR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Sous réserve du respect intégral du présent accord et de la contrepartie financière versée,
+l'Auteur concède à l'Acheteur une licence :
+
+  — Non exclusive (d'autres acheteurs peuvent bénéficier de droits identiques)
+  — Mondiale (sans restriction géographique de déploiement)
+  — Commerciale (exploitable dans tout cadre commercial, sans restriction de secteur)
+  — Perpétuelle sur la version livrée (sans expiration, sous réserve de conformité)
+  — Sans redevance récurrente sur les revenus générés par les déploiements
+
+3.1 Déploiement et exploitation
+
+L'Acheteur peut :
+  — Installer et exécuter le Logiciel sur ses propres serveurs ou ceux de ses clients
+  — Déployer autant d'instances que nécessaire dans le cadre de ses activités
+  — Exploiter commercialement les instances déployées et conserver l'intégralité des revenus
+  — Opérer des instances pour des clients tiers en mode SaaS géré, sous sa propre marque
+
+3.2 Personnalisation et modification
+
+L'Acheteur peut :
+  — Personnaliser intégralement le branding, les couleurs, le domaine et l'identité visuelle
+  — Modifier le code source pour ses besoins métiers spécifiques
+  — Adapter la logique métier, les intégrations externes et les automatisations
+  — Modifier les templates, le CSS, les scripts, les configurations et les paramètres
+  — Conserver ses modifications de façon strictement privée dans le cadre de ses projets
+
+3.3 Usage en prestation d'agence
+
+L'Acheteur agissant en qualité de prestataire, développeur ou agence peut :
+  — Utiliser le Logiciel dans des projets réalisés pour le compte de ses clients
+  — Livrer à ses clients finaux des instances opérationnelles déployées
+  — Facturer ses clients pour le déploiement, la personnalisation et la maintenance
+  — Proposer des services de formation, d'intégration et de support sur la base du Logiciel
+  — Livrer le code source à un client dans le cadre d'une prestation sur accord écrit explicite
+    de l'Auteur, à condition que ce client soit soumis à des obligations de confidentialité équivalentes
+
+3.4 Revente de services (autorisée)
+
+L'Acheteur peut vendre à ses propres clients :
+  — Des instances déployées et opérationnelles
+  — Des services d'hébergement, de maintenance, de mise à jour et de support
+  — Des services de personnalisation et d'adaptation métier
+  — Des solutions SaaS construites sur la base du Logiciel
+  — Des formations à l'utilisation des instances qu'il a déployées
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 4 — INTERDICTIONS STRICTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Sauf autorisation expresse, préalable et écrite de l'Auteur, sont strictement prohibés :
+
+4.1 Revente du code source
+
+Toute revente, cession, mise à disposition ou distribution du code source brut en tant
+que produit source autonome, sous quelque forme que ce soit : modifié, renommé, repackagé,
+fragmenté, compilé, archivé ou présenté sous une autre identité. Cette interdiction
+s'applique quel que soit le mode de distribution : vente directe, place de marché, dépôt
+public, partage pair-à-pair ou toute autre méthode.
+
+4.2 Publication en accès public
+
+Toute publication, mise en ligne ou référencement du code source dans un espace
+accessiblement publiquement sans authentification, y compris mais sans limitation : GitHub,
+GitLab, Bitbucket, npm, PyPI, SourceForge, ou tout autre registre ou plateforme d'hébergement.
+
+4.3 Revendication de paternité
+
+Toute affirmation, implicite ou explicite, dans un contexte professionnel, commercial,
+contractuel ou public, selon laquelle l'Acheteur serait l'auteur ou le co-auteur du code
+source original du Logiciel. L'Acheteur peut légitimement se présenter comme intégrateur,
+déployeur ou développeur de ses propres modifications, mais non comme auteur du socle.
+
+4.4 Altération des mentions de propriété
+
+Toute suppression, modification, occultation ou falsification des mentions de copyright,
+des en-têtes de fichiers sources, des fichiers LICENSE.md ou IP_AGREEMENT.txt, ou de
+toute autre mention d'appartenance intellectuelle intégrée dans le Logiciel.
+
+4.5 Cession non autorisée de licence
+
+Toute cession, transfert, sous-licence ou partage des droits accordés par le présent
+accord à un tiers, sans accord écrit préalable de l'Auteur. Une telle cession requiert
+une contrepartie financière négociée séparément.
+
+4.6 Contournement des mécanismes de sécurité
+
+Toute désactivation délibérée ou contournement des mécanismes de sécurité intégrés
+au Logiciel sans justification technique sérieuse, notamment : l'authentification
+PBKDF2-SHA256, le rate limiting progressif par IP, la vérification HMAC-SHA256 des
+webhooks, les signatures cryptographiques des montants USDT et les tokens à usage unique.
+
+4.7 Usage contraire à l'ordre public
+
+Toute utilisation du Logiciel à des fins illicites, contraires à l'ordre public, aux
+réglementations applicables en matière de commerce électronique, de protection des données
+personnelles, de lutte contre le blanchiment d'argent, ou de réglementation des paiements.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 5 — COMMERCIALISATION INTERNATIONALE ET TRANSCONTINENTALE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Portée géographique de la licence
+
+La licence accordée est mondiale. L'Acheteur peut déployer et exploiter le Logiciel dans
+toute juridiction sans restriction géographique liée à la licence elle-même.
+
+5.2 Conformité locale à la charge de l'Acheteur
+
+L'Acheteur est seul responsable de la conformité de ses déploiements aux réglementations
+locales applicables dans les juridictions où il opère, notamment :
+
+  — La réglementation des paiements électroniques (obtention des agréments requis)
+  — La protection des données personnelles (RGPD, loi 10-013 au Bénin, équivalents)
+  — Le droit du commerce électronique local
+  — Les réglementations fiscales applicables aux transactions en ligne
+  — Les réglementations relatives aux actifs numériques et crypto-monnaies
+  — Les exigences de conformité des opérateurs de téléphonie mobile (USSD)
+
+5.3 Feature flag USSD
+
+L'intégration USSD (Mobile Money MTN/Moov par codes USSD natifs) est une fonctionnalité
+optionnelle contrôlée par le paramètre `ENABLE_DIRECT_OPERATOR` dans le fichier de
+configuration `.env`. L'Acheteur est responsable de l'obtention de tout accord commercial
+ou technique nécessaire avec les opérateurs de téléphonie mobile dans les marchés où il
+active cette fonctionnalité.
+
+5.4 Plurijuridictionnalité
+
+Lorsque l'Acheteur déploie le Logiciel dans des juridictions multiples, le présent accord
+est régi dans son ensemble par le droit applicable au lieu d'établissement de l'Auteur,
+sans préjudice des protections internationales découlant des conventions multilatérales
+auxquelles sont parties les pays d'établissement respectifs des parties.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 6 — SÉCURITÉ, INTÉGRITÉ ET RESPONSABILITÉ TECHNIQUE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Mécanismes de sécurité intégrés
+
+Le Logiciel intègre des mécanismes de sécurité renforcés :
+
+  — Authentification admin par hachage PBKDF2-SHA256 avec comparaison en temps constant
+  — Rate limiting progressif par adresse IP (15 min / 1 h / 24 h)
+  — Vérification HMAC-SHA256 des webhooks de toutes les passerelles de paiement
+  — Montants crypto signés cryptographiquement par ordre (signature anti-replay)
+  — Tokens de téléchargement à usage unique avec expiration de 10 minutes
+  — Protection de l'accès aux formations par device identifier (anti-partage)
+  — Hachage SHA-256 irréversible des emails d'avis clients (protection de la vie privée)
+  — Déduplication des transactions blockchain
+
+6.2 Obligation de maintenance de la sécurité
+
+L'Acheteur s'engage à maintenir en état opérationnel les mécanismes de sécurité listés
+ci-dessus dans ses déploiements, à les appliquer aux nouvelles fonctionnalités qu'il
+développe, et à alerter ses clients finaux de toute vulnérabilité dont il aurait connaissance.
+
+6.3 Limitation de responsabilité de l'Auteur
+
+Le Logiciel est fourni « en l'état ». L'Auteur ne peut être tenu responsable :
+
+  — Des pertes de données, de revenus ou de profits subis par l'Acheteur ou ses clients
+  — Des interruptions de service liées à des prestataires tiers
+  — Des failles introduites par des modifications de l'Acheteur
+  — Des conséquences d'une mauvaise configuration
+  — Des défaillances des passerelles de paiement, des réseaux blockchain ou des opérateurs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 7 — CONFIDENTIALITÉ ET NON-DIVULGATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Obligation de confidentialité
+
+L'Acheteur s'engage à traiter le code source comme une information strictement
+confidentielle. Il prend toutes les mesures raisonnables pour en empêcher la divulgation
+non autorisée, notamment :
+
+  — Limiter l'accès au code source aux seuls membres de son équipe qui en ont besoin
+  — Soumettre ces membres à des obligations de confidentialité adéquates
+  — Ne pas stocker le code source dans des environnements accessibles publiquement
+  — Supprimer les copies du code source non nécessaires à l'exploitation en cours
+
+7.2 Durée de l'obligation
+
+L'obligation de confidentialité est valable pour toute la durée de la licence et
+se prolonge pendant une durée de cinq (5) ans après résiliation éventuelle du présent
+accord, ou indéfiniment si le secret commercial est maintenu.
+
+7.3 Exceptions
+
+L'obligation de confidentialité ne s'applique pas aux informations qui :
+  — Sont ou deviennent publiquement connues sans faute de l'Acheteur
+  — Doivent être divulguées en vertu d'une obligation légale ou d'une décision judiciaire
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 8 — RÉSILIATION ET CONSÉQUENCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Causes de résiliation
+
+L'Auteur peut résilier la présente licence avec effet immédiat en cas de violation
+grave ou répétée, notamment :
+
+  — Publication non autorisée du code source
+  — Revente non autorisée du code source comme produit autonome
+  — Revendication frauduleuse de paternité
+  — Altération ou suppression des mentions de propriété intellectuelle
+  — Cession non autorisée de licence à un tiers
+
+8.2 Résiliation par mise en demeure
+
+Pour les violations susceptibles de régularisation (ex : configuration non conforme,
+mention manquante), l'Auteur adressera en priorité une mise en demeure de remédiation
+dans un délai raisonnable, avant toute résiliation définitive.
+
+8.3 Effets de la résiliation
+
+À la résiliation :
+  — L'Acheteur perd immédiatement le droit d'utiliser le code source
+  — Les instances déjà déployées peuvent continuer à fonctionner pour honorer les
+    engagements en cours envers les clients finaux, pour une durée maximale de 90 jours
+  — L'Acheteur n'a pas droit au remboursement de la contrepartie versée
+  — L'obligation de confidentialité reste pleinement en vigueur
+
+8.4 Recours
+
+La résiliation ne prive pas l'Auteur de tout autre recours légal ou contractuel à sa
+disposition, notamment en dommages-intérêts pour le préjudice subi.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 9 — CLAUSE DE RÉSERVE ET PRÉSOMPTION DE PROPRIÉTÉ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Présomption de propriété
+
+La présence du présent document dans toute version livrée du Logiciel vaut présomption
+de propriété en faveur de Frahane BIO sur l'ensemble des éléments couverts par
+l'Article 1, à moins de preuve contraire dûment établie.
+
+9.2 Absence de renonciation implicite
+
+  — L'absence de mention de copyright dans une instance déployée ne vaut pas renonciation
+    aux droits de l'Auteur
+  — Le fait d'accorder une licence n'emporte jamais abandon de la propriété du Logiciel
+  — L'absence de poursuite immédiate d'une violation ne vaut pas tolérance définitive
+  — La délivrance de plusieurs licences simultanées ne crée aucun droit de copropriété
+    entre les Acheteurs
+
+9.3 Intégrité du document
+
+Le présent accord ne peut être modifié que par un avenant écrit signé par l'Auteur.
+Aucune pratique commerciale, aucun usage du secteur, et aucune communication verbale
+ne peut l'amender ou en modifier la portée.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 10 — DROIT APPLICABLE ET RÈGLEMENT DES DIFFÉRENDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 Droit applicable
+
+Le présent accord est régi par le droit applicable au lieu d'établissement de l'Auteur,
+sans préjudice des protections internationales découlant de :
+
+  — La Convention de Berne pour la protection des œuvres littéraires et artistiques
+  — L'Accord sur les aspects des droits de propriété intellectuelle qui touchent
+    au commerce (ADPIC/TRIPS) dans le cadre de l'OMC
+  — Les conventions bilatérales ou multilatérales applicables entre les pays des parties
+
+10.2 Résolution amiable
+
+En cas de différend relatif à l'interprétation ou à l'exécution du présent accord,
+les parties s'engagent à tenter de bonne foi une résolution amiable dans un délai de
+trente (30) jours à compter de la notification du différend par la partie la plus diligente.
+
+10.3 Médiation et arbitrage
+
+À défaut de résolution amiable, les parties peuvent convenir de soumettre leur différend
+à un médiateur indépendant ou à une procédure d'arbitrage avant tout recours judiciaire.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARTICLE 11 — CONTACT LÉGAL ET ACQUISITION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Frahane BIO — Auteur & Architecte logiciel
+Kandi, Bénin — Afrique de l'Ouest
+Email  : Frahanebio@gmail.com
+Mobile : +229 64 17 84 83
+WhatsApp : https://wa.me/22964178483
+
+Pour toute demande relative aux licences, aux cessions de droits supplémentaires,
+aux autorisations spéciales ou aux partenariats commerciaux, contacter l'Auteur
+directement par les coordonnées ci-dessus.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VERSION COURTE — EN-TÊTES DE FICHIERS SOURCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  # © 2025 – 2026 Frahane BIO. Tous droits réservés.
+  # Logiciel sous licence source commerciale white label.
+  # Le code source original demeure la propriété exclusive de Frahane BIO.
+  # Déploiement et exploitation commerciale autorisés sous conditions de licence.
+  # Revente du code source interdite sans accord écrit de l'Auteur.
+  # Contact : Frahanebio@gmail.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VERSION COURTE — COMMENTAIRES HTML (INVISIBLE POUR L'UTILISATEUR FINAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  <!--
+    Copyright © 2025 – 2026 Frahane BIO. All rights reserved.
+    This software is the exclusive intellectual property of Frahane BIO.
+    White-label deployment authorized under commercial source license terms.
+    Source code redistribution prohibited without written authorization.
+    Licensing: Frahanebio@gmail.com
+  -->
